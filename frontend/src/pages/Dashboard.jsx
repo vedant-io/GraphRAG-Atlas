@@ -7,11 +7,11 @@ import {
   CardDescription,
   CardHeader,
   CardTitle,
-} from "../components/ui/card";
-import { Button } from "../components/ui/button";
-import { Badge } from "../components/ui/badge";
-import { fetchGraph } from "../lib/api";
-import GraphFocus from "../components/graph/GraphFocus";
+} from "../components/ui/card.jsx";
+import { Button } from "../components/ui/button.jsx";
+import { Badge } from "../components/ui/badge.jsx";
+import { fetchGraph } from "../lib/api.js";
+import GraphFocus from "../components/graph/GraphFocus.jsx";
 import {
   Upload,
   Orbit,

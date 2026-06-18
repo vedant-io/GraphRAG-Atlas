@@ -1,8 +1,8 @@
 import { useCallback, useState } from "react";
 import { UploadCloud, FileArchive, Github } from "lucide-react";
-import { Button } from "./ui/button";
-import { Input } from "./ui/input";
-import { cn } from "../lib/utils";
+import { Button } from "./ui/button.jsx";
+import { Input } from "./ui/input.jsx";
+import { cn } from "../lib/utils.js";
 
 export default function UploadDropzone({ onUpload, onUploadGithub, status }) {
   const [dragActive, setDragActive] = useState(false);

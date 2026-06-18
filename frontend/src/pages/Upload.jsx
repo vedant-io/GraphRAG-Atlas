@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import UploadDropzone from "../components/UploadDropzone";
+import UploadDropzone from "../components/UploadDropzone.jsx";
 import {
   Card,
   CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
-} from "../components/ui/card";
-import { uploadZip, uploadGithub } from "../lib/api";
+} from "../components/ui/card.jsx";
+import { uploadZip, uploadGithub } from "../lib/api.js";
 import { FileCode, GitBranch, Scan } from "lucide-react";
 
 const steps = [

@@ -1,15 +1,15 @@
 import { useRef, useState } from "react";
 import { Send, Sparkles, Bot, User } from "lucide-react";
-import { Button } from "../ui/button";
-import { Textarea } from "../ui/textarea";
-import { ScrollArea } from "../ui/scroll-area";
-import { Card, CardContent } from "../ui/card";
-import { Badge } from "../ui/badge";
-import { sendChat } from "../../lib/api";
-import { useUpdateContext } from "../../lib/UpdateContext";
-import DeepAgentPanel from "./DeepAgentPanel";
-import CodeViewer from "./CodeViewer";
-import GitHubPush from "./GitHubPush";
+import { Button } from "../ui/button.jsx";
+import { Textarea } from "../ui/textarea.jsx";
+import { ScrollArea } from "../ui/scroll-area.jsx";
+import { Card, CardContent } from "../ui/card.jsx";
+import { Badge } from "../ui/badge.jsx";
+import { sendChat } from "../../lib/api.js";
+import { useUpdateContext } from "../../lib/UpdateContext.jsx";
+import DeepAgentPanel from "./DeepAgentPanel.jsx";
+import CodeViewer from "./CodeViewer.jsx";
+import GitHubPush from "./GitHubPush.jsx";
 
 function EvidenceCard({ evidence }) {
   return (

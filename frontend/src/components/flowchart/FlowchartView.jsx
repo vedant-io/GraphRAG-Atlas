@@ -10,15 +10,15 @@ import {
 } from "@xyflow/react";
 import "@xyflow/react/dist/style.css";
 
-import FlowchartNode from "./FlowchartNode";
-import FlowchartEdge from "./FlowchartEdge";
-import { fetchGraph } from "../../lib/api";
-import { Badge } from "../ui/badge";
-import { Button } from "../ui/button";
-import { ScrollArea } from "../ui/scroll-area";
-import { labelPalette } from "../graph/Graph3D";
-import { useUpdateContext } from "../../lib/UpdateContext";
-import CodeViewer from "../chat/CodeViewer";
+import FlowchartNode from "./FlowchartNode.jsx";
+import FlowchartEdge from "./FlowchartEdge.jsx";
+import { fetchGraph } from "../../lib/api.js";
+import { Badge } from "../ui/badge.jsx";
+import { Button } from "../ui/button.jsx";
+import { ScrollArea } from "../ui/scroll-area.jsx";
+import { labelPalette } from "../graph/Graph3D.jsx";
+import { useUpdateContext } from "../../lib/UpdateContext.jsx";
+import CodeViewer from "../chat/CodeViewer.jsx";
 import { RefreshCcw, X, ChevronRight, FileCode } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 

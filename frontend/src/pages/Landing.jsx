@@ -3,8 +3,8 @@ import { ArrowRight, Box, Zap, GitCommitHorizontal, UploadCloud } from "lucide-r
 import { motion } from "framer-motion";
 
 // Import existing visual components in compact mode
-import GraphFocus from "../components/graph/GraphFocus";
-import FlowchartView from "../components/flowchart/FlowchartView";
+import GraphFocus from "../components/graph/GraphFocus.jsx";
+import FlowchartView from "../components/flowchart/FlowchartView.jsx";
 
 export default function Landing() {
   const fadeIn = {

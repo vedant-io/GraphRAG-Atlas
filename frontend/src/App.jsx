@@ -1,13 +1,13 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import { UpdateProvider } from "./lib/UpdateContext";
-import AppShell from "./components/layout/AppShell";
-import Dashboard from "./pages/Dashboard";
-import Upload from "./pages/Upload";
-import Graph from "./pages/Graph";
-import Flowchart from "./pages/Flowchart";
-import Chat from "./pages/Chat";
-import BlastRadius from "./pages/BlastRadius";
-import Landing from "./pages/Landing";
+import { UpdateProvider } from "./lib/UpdateContext.jsx";
+import AppShell from "./components/layout/AppShell.jsx";
+import Dashboard from "./pages/Dashboard.jsx";
+import Upload from "./pages/Upload.jsx";
+import Graph from "./pages/Graph.jsx";
+import Flowchart from "./pages/Flowchart.jsx";
+import Chat from "./pages/Chat.jsx";
+import BlastRadius from "./pages/BlastRadius.jsx";
+import Landing from "./pages/Landing.jsx";
 
 export default function App() {
   return (

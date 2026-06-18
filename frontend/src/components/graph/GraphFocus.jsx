@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState, useCallback, useRef } from "react";
-import { Badge } from "../ui/badge";
-import { Button } from "../ui/button";
-import { Input } from "../ui/input";
-import { ScrollArea } from "../ui/scroll-area";
-import { fetchGraph } from "../../lib/api";
-import Graph3D, { labelPalette } from "./Graph3D";
-import { useUpdateContext } from "../../lib/UpdateContext";
-import CodeViewer from "../chat/CodeViewer";
+import { Badge } from "../ui/badge.jsx";
+import { Button } from "../ui/button.jsx";
+import { Input } from "../ui/input.jsx";
+import { ScrollArea } from "../ui/scroll-area.jsx";
+import { fetchGraph } from "../../lib/api.js";
+import Graph3D, { labelPalette } from "./Graph3D.jsx";
+import { useUpdateContext } from "../../lib/UpdateContext.jsx";
+import CodeViewer from "../chat/CodeViewer.jsx";
 import {
   RefreshCcw,
   Search,

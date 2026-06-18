@@ -1,9 +1,9 @@
 import { useState, useCallback } from "react";
 import { X, Copy, Check, FileText, ArrowLeftRight } from "lucide-react";
-import { Button } from "../ui/button";
-import { Badge } from "../ui/badge";
-import { ScrollArea } from "../ui/scroll-area";
-import { fetchFileContent } from "../../lib/api";
+import { Button } from "../ui/button.jsx";
+import { Badge } from "../ui/badge.jsx";
+import { ScrollArea } from "../ui/scroll-area.jsx";
+import { fetchFileContent } from "../../lib/api.js";
 
 export default function CodeViewer({ filePath, onClose, originalContent }) {
   const [content, setContent] = useState(null);

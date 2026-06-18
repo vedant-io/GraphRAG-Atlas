@@ -1,12 +1,12 @@
 import { useState } from "react";
-import { Button } from "./ui/button";
-import { Input } from "./ui/input";
-import { Card, CardContent } from "./ui/card";
-import { Badge } from "./ui/badge";
-import { ScrollArea } from "./ui/scroll-area";
-import { fetchBlastRadius } from "../lib/api";
+import { Button } from "./ui/button.jsx";
+import { Input } from "./ui/input.jsx";
+import { Card, CardContent } from "./ui/card.jsx";
+import { Badge } from "./ui/badge.jsx";
+import { ScrollArea } from "./ui/scroll-area.jsx";
+import { fetchBlastRadius } from "../lib/api.js";
 import { Zap } from "lucide-react";
-import { labelPalette } from "./graph/Graph3D";
+import { labelPalette } from "./graph/Graph3D.jsx";
 
 export default function BlastRadiusPanel() {
   const [entityName, setEntityName] = useState("");

@@ -21,7 +21,7 @@ services:
       context: ./frontend
       dockerfile: Dockerfile
       args:
-        - VITE_API_BASE_URL=${VITE_API_BASE_URL:-http://localhost:8010}
+        - BACKEND_URL=${BACKEND_URL:-http://backend:8010}
     container_name: graphrag-frontend
     ports:
       - "3030:3030"

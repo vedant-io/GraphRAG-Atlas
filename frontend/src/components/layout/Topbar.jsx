@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { useLocation, Link } from "react-router-dom";
 import { Menu, Sparkles, ArrowLeft } from "lucide-react";
-import { Button } from "../ui/button";
-import { Badge } from "../ui/badge";
-import { fetchGraph } from "../../lib/api";
+import { Button } from "../ui/button.jsx";
+import { Badge } from "../ui/badge.jsx";
+import { fetchGraph } from "../../lib/api.js";
 
 const pageTitle = {
   "/": "Overview",

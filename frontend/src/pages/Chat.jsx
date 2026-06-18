@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import ChatPanel from "../components/chat/ChatPanel";
+import ChatPanel from "../components/chat/ChatPanel.jsx";
 
 export default function Chat() {
   return (

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import BlastRadiusPanel from "../components/BlastRadiusPanel";
+import BlastRadiusPanel from "../components/BlastRadiusPanel.jsx";
 
 export default function BlastRadius() {
   return (

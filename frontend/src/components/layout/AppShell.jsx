@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import Sidebar from "./Sidebar";
-import Topbar from "./Topbar";
-import { Button } from "../ui/button";
+import Sidebar from "./Sidebar.jsx";
+import Topbar from "./Topbar.jsx";
+import { Button } from "../ui/button.jsx";
 import { X } from "lucide-react";
 
 export default function AppShell({ children }) {

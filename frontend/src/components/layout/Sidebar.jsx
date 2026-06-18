@@ -1,11 +1,11 @@
 import { NavLink } from "react-router-dom";
-import { navItems } from "../../data/nav";
-import { cn } from "../../lib/utils";
+import { navItems } from "../../data/nav.js";
+import { cn } from "../../lib/utils.js";
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from "../ui/tooltip";
+} from "../ui/tooltip.jsx";
 
 export default function Sidebar({ variant = "desktop" }) {
   if (variant === "mobile") {

@@ -8,10 +8,10 @@ import {
   ChevronUp,
 } from "lucide-react";
 import { useState } from "react";
-import { Button } from "../ui/button";
-import { Badge } from "../ui/badge";
-import { ScrollArea } from "../ui/scroll-area";
-import { downloadCodebase } from "../../lib/api";
+import { Button } from "../ui/button.jsx";
+import { Badge } from "../ui/badge.jsx";
+import { ScrollArea } from "../ui/scroll-area.jsx";
+import { downloadCodebase } from "../../lib/api.js";
 
 export default function DeepAgentPanel({
   plan,

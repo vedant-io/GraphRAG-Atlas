@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { X, GitBranch, Loader2, CheckCircle, AlertCircle } from "lucide-react";
-import { Button } from "../ui/button";
-import { Input } from "../ui/input";
-import { pushToGithub } from "../../lib/api";
+import { Button } from "../ui/button.jsx";
+import { Input } from "../ui/input.jsx";
+import { pushToGithub } from "../../lib/api.js";
 
 export default function GitHubPush({ onClose, defaultRepoUrl = "", defaultMessage = "" }) {
   const [repoUrl, setRepoUrl] = useState(defaultRepoUrl);
