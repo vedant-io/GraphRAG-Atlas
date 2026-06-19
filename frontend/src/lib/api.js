@@ -1,5 +1,7 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8010";
-const API_PREFIX = `${API_BASE}/api`;
+const API_BASE = import.meta.env.VITE_API_BASE_URL !== undefined
+  ? import.meta.env.VITE_API_BASE_URL
+  : "http://127.0.0.1:8010";
+const API_PREFIX = API_BASE ? `${API_BASE}/api` : "/api";
 
 async function handleJson(response) {
   if (!response.ok) {

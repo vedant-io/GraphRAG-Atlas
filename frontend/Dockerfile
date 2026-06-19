@@ -29,10 +29,12 @@ ENV BACKEND_URL=$BACKEND_URL
 COPY --from=build /app/dist /usr/share/nginx/html
 
 # Custom nginx config
+# This is the most robust way for Dokploy.
 # 1. Handles React Router (try_files)
-# 2. Proxies /api requests to the BACKEND_URL
+# 2. Proxies any request to /api/... to the same path on the backend
 RUN echo 'server { \
     listen 3030; \
+    client_max_body_size 100M; \
     location / { \
         root /usr/share/nginx/html; \
         index index.html; \
